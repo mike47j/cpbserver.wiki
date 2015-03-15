@@ -10,11 +10,11 @@ In our tournament Medals are given for shooting the round for your age (or longe
 
 The junior championship was needed because we have trophies. Junior championship points are calculated as scores are entered. The score is divided by the Bowmen classification score for each age group and round and multiplying by 2000. Rounds without a bowmen classification score are calculated using the handicap for the bowmen classification.
 
-![http://cpbserver.googlecode.com/svn/trunk/images/leaderj.jpg](http://cpbserver.googlecode.com/svn/trunk/images/leaderj.jpg)
+![](https://github.com/mike47j/cpbserver/blob/master/images/leaderj.jpg)
 
 The handicap leader board is calculated from the archers score + 1440 -
 the handicap score for the number of arrows and distance shot so far. So before an arrow is shot, everyone will have an adjusted score of 1440, and those shooting above their handicap will see this increase as the round progresses. If you want to include a VI round in the handicap tournament then you can use David Lane's algorithm to produce handicap tables for their rounds. http://www.crystalpalacebowmen.org.uk/handicap.shtml
 
-![http://cpbserver.googlecode.com/svn/trunk/images/leaderh.jpg](http://cpbserver.googlecode.com/svn/trunk/images/leaderh.jpg)
+![](https://github.com/mike47j/cpbserver/blob/master/images/leaderh.jpg)
 
-![http://cpbserver.googlecode.com/svn/trunk/images/leadert.jpg](http://cpbserver.googlecode.com/svn/trunk/images/leadert.jpg)
+![](https://github.com/mike47j/cpbserver/blob/master/images/leadert.jpg)
