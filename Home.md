@@ -8,4 +8,4 @@ Using the running slips with every arrow recorded I reckon it takes about 15 sec
 
 This is probably best run as a stand alone network instead of connected to the internet. That way you only have hackers within a few hundred yard attacking the scoring system.
 
-[Download and Installation|Download-and-Installation]
+[[Download and Installation | Download-and-Installation]]
