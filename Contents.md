@@ -4,7 +4,7 @@
 
 [[Set up a Tournament | SetUp]]
 
-[[Add Archers | AddArchers]]
+[[Add Archers | Add-Archers]]
 
 [[Allocate Archers to Targets | Allocate]]
 
