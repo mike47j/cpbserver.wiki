@@ -1,5 +1,5 @@
 # Contents #
-[Download and Installation](Installation.md)
+[Download and Installation](Download-and-Installation.md)
 
 [Leader Board / Results](LeaderBoard.md)
 
