@@ -1,5 +1,3 @@
-# Download and Installation
-
 [Contents](Contents) [Next](LeaderBoard)
 
 Download from https://github.com/mike47j/cpbserver/releases.
