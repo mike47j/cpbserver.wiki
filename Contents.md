@@ -1,27 +1,27 @@
 [[Download and Installation | Download-and-Installation]]
 
-[[Leader Board / Results | LeaderBoard]]
+[[Leader Board / Results | Leader-Board]]
 
-[[Set up a Tournament | SetUp]]
+[[Set up a Tournament | Set-Up]]
 
 [[Add Archers | Add-Archers]]
 
 [[Allocate Archers to Targets | Allocate]]
 
-[[Change Archers Details | ChangeDetails]]
+[[Change Archers Details | Change-Details]]
 
-[[Move an Archer or Swap 2 Archers | MoveSwap]]
+[[Move an Archer or Swap 2 Archers | Move-or-Swap-Archers]]
 
-[[First 24 Arrows Handicaps | Handicap24]]
+[[First 24 Arrows Handicaps | First-24-Arrows-Handicaps]]
 
 [[Printing | Printing]]
 
-[[Printing Running Slips and Score Sheets | Running]]
+[[Printing Running Slips and Score Sheets | Running-Slips-and-Score-Sheets]]
 
-[[Index Page | IndexPage]]
+[[Index Page | Index-Page]]
 
-[[Score Entry | ScoreEntry]]
+[[Score Entry | Score-Entry]]
 
-[[CSV file format | FileFormat]]
+[[CSV file format | CSV-File-Format]]
 
-[[Non-standard Rounds | NewRounds]]
+[[Non-standard Rounds | New-Rounds]]
