@@ -1,4 +1,4 @@
-[Contents](Contents.md) [Printing](Printing.md)
+[Contents](Contents) [Printing](Printing)
 
 For fun handicap shoots where the handicap is worked out on the first 24 arrows shot. So those that start badly have a good chance to win.
 
