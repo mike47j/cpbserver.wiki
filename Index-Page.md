@@ -1,4 +1,4 @@
-[Contents](Contents) [Next](ScoreEntry)
+[Contents](Contents) [Next](Score-Entry)
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/index.jpg)
 
