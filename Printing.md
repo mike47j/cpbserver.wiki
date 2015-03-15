@@ -1,4 +1,4 @@
-[Contents](Contents) [Next](Running)
+[Contents](Contents) [Next](Running-Slips-and-Score-Sheets)
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/print.jpg)
 
