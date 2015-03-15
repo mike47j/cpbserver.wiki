@@ -1,4 +1,4 @@
-[Contents](Contents) [Next](Move-Swap)
+[Contents](Contents) [Next](Move-or-Swap-Archers)
 
 Usually there will be small changes to archers details discovered at the start of the tournament. From the score entry page you can click "Edit" to reach this page and clicking "Enter + Score" will update the details and return to the score entry page for this archer.
 
