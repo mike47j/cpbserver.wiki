@@ -1,27 +1,27 @@
-[Download and Installation](Download-and-Installation)
+[[Download and Installation | Download-and-Installation]]
 
-[Leader Board / Results](LeaderBoard.md)
+[[Leader Board / Results | LeaderBoard]]
 
-[Set up a Tournament](SetUp.md)
+[[Set up a Tournament | SetUp]]
 
-[Add Archers](AddArchers.md)
+[[Add Archers | AddArchers]]
 
-[Allocate Archers to Targets](Allocate.md)
+[[Allocate Archers to Targets | Allocate]]
 
-[Change Archers Details](ChangeDetails.md)
+[[Change Archers Details | ChangeDetails]]
 
-[Move an Archer or Swap 2 Archers](MoveSwap.md)
+[[Move an Archer or Swap 2 Archers | MoveSwap]]
 
-[First 24 Arrows Handicaps](Handicap24.md)
+[[First 24 Arrows Handicaps | Handicap24]]
 
-[Printing](Printing.md)
+[[Printing | Printing]]
 
-[Printing Running Slips and Score Sheets](Running.md)
+[[Printing Running Slips and Score Sheets | Running]]
 
-[Index Page](IndexPage.md)
+[[Index Page | IndexPage]]
 
-[Score Entry](ScoreEntry.md)
+[[Score Entry | ScoreEntry]]
 
-[CSV file format](FileFormat.md)
+[[CSV file format | FileFormat]]
 
-[Non-standard Rounds](NewRounds.md)
+[[Non-standard Rounds | NewRounds]]
