@@ -1,4 +1,3 @@
-# Contents #
 [Download and Installation](Download-and-Installation)
 
 [Leader Board / Results](LeaderBoard.md)
