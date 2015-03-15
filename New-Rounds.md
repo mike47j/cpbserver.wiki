@@ -1,0 +1,38 @@
+The file "rounds.txt" contains information about the rounds. If you need to add a new round then this file can be changed. Because its a JavaScript file, every line end in ")," except the last which is only ")". So if you add anything it's simplest to add it at the beginning. The information is used for scoresheets, running slips, handicaps etc.
+```
+new Array("Windsor", 0,6, Imperial, 36, 60, 122, 36, 50, 122, 36, 40, 122, 0, 0, 0, TieBreakAGBImperial),
+new Array("Short Windsor", 0,6, Imperial, 36, 50, 122, 36, 40, 122, 36, 30, 122, 0, 0, 0, TieBreakAGBImperial),
+new Array("Junior Windsor", 0,6, Imperial, 36, 40, 122, 36, 30, 122, 36, 20, 122, 0, 0, 0, TieBreakAGBImperial),
+new Array("Short Junior Windsor", 0,6, Imperial, 36, 30, 122, 36, 20, 122, 36, 10, 122, 0, 0, 0, TieBreakAGBImperial),
+new Array("New Western", 0,6, Imperial, 48, 100, 122, 48, 80, 122, 0, 0, 0, 0, 0, 0, TieBreakAGBImperial),
+```
+
+Each line has:
+  * The round name in "
+  * 0 for imperial distances or 1 for metric distances,
+  * the number of arrows shot in half a dozen, usually 6, but 5 for Worcester
+  * The scoring:
+    * Metric = 0, ten zones X or 10, 9, 8, 7, 6, 5, 4, 3, 2, 1
+    * Imperial = 1, five zones 9, 7, 5, 3, 1
+    * CompoundMetric = 2, inner ten = 10, outer 10 = 9 ...
+    * Triple = 3, 5 zone triple target 10, 9, 8, 7 ,6
+    * CompoundTriple = 4, 5 zone triple with inner ten
+    * Worcester = 5, 5 zone 5, 4, 3, 2, 1
+    * SixZone = 7, 6 zone 10, 9, 8, 7, 6, 5
+  * then 4 groups of 3 numbers:
+    * the number of arrows at this distance
+    * distance in yards or meters as selected above
+    * the full 10 zone target size in cm, not the actual size
+  * then the tie break type
+    * TieBreakAGBImperial = 0  // Hits, Golds
+    * TieBreakAGBMetric = 1    // Hits, 10s
+    * TieBreakAGBWorcester = 2 // Hits, 5s
+    * TieBreakWAOutdoor = 3    // X/10s, Xs
+    * TieBreakWAIndoor = 4     // 10s, 9s
+
+```
+new Array("Burntwood National", 1, 6, Imperial, 48, 30, 60, 24, 30, 80, 0, 0, 0, 0, 0, 0, TieBreakAGBImperial),
+new Array("Burntwood Warwick", 1, 6, Imperial, 24, 30, 60, 24, 30, 80, 0, 0, 0, 0, 0, 0, TieBreakAGBImperial),
+new Array("VIIR 1", 1, 6, Metric, 36, 30, 40, 36, 30, 60, 36, 30, 80, 36, 30, 122, TieBreakWAOutdoor),
+new Array("VIIR 2", 1, 6, Metric, 36, 30, 60, 36, 30, 80, 36, 30, 80, 36, 30, 122, TieBreakWAOutdoor),
+```
