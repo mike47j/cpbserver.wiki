@@ -1,4 +1,4 @@
-[Contents](Contents) [Next](LeaderBoard)
+[Contents](Contents) [Next](Leader-Board)
 
 Download from https://github.com/mike47j/cpbserver/releases.
 
