@@ -27,11 +27,10 @@ Timeout is the time delay with no data being entered, before a backup is done. U
 
 I'm using Windows 7 and Visual Studio Express 2013 to develop this.
 
-The server no longer runs on XP as this needs .Net 3.5 and only allows 10 connections. Windows 7 and 8 support up to 20 connections, to get more than 20 connections needs a server. Linux Mono needs .Net 4.0 or 4.5.
+The server does not run on Windows XP as this needs .Net 3.5 and only allows 10 connections. Windows 7 and 8 support up to 20 connections, to get more than 20 connections needs a server. Linux Mono needs .Net 4.0 or 4.5.
 
-The web browser needs HTML 5 to input data, so XP needs a recent version of Opera, or Firefox etc.
-
-The leader board I've also tried displaying on a Samsung Galaxy Ace.
+The web browser needs HTML 5 to input data, so Windows XP needs a recent version of Opera, or Firefox etc.
+The leader board can be displayed on a Samsung Galaxy Ace, so should work on most smart phones. Some work needs to be done to make score entry easy on tablets or mobile phones.
 
 To run the server on Linux, you need to install "mono" runtime.
 Then open a terminal and cd to the directory with the program.
