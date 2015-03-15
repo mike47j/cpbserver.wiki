@@ -1,0 +1,41 @@
+# Download and Installation
+
+[Contents](Contents.md) [Next](LeaderBoard.md)
+
+Download https://github.com/mike47j/cpbserver/blob/master/cpb.zip. This version dated 10th March 2015.
+
+Save the file, click on the file to unpack all the files. Copy all the files to a directory and double click on "cpbserver.exe" to run it. If the directory is on a usb memory stick then it can be moved if the computer fails. Probably best if the server is run on a laptop with a good battery. Because it opens a couple of TCP/IP ports, Windows Firewall and some anti-virus software may block access, hopefully it will ask before it does this so you can allow access.
+
+When the program starts a window should open and display something like:
+```
+CPBserver  Copyright (C) 2014 Mike Johnson
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it.
+See gpl.txt or http://www.gnu.org/licenses/ for conditions.
+
+Server address 192.168.1.64 ports 80, 4023
+```
+To check its working open a web browser on the same pc and enter "http://127.0.0.1" as the address, the leader board should be shown.
+
+Type "shutdown" into the window to save the data stored in the server in the file "data.csv" and to close down the server.
+
+There is a small configuration file "cpbserver.cfg" which has a single line and may look like:
+
+`?Path=&Result=80&Update=4023&Timeout=20 `
+
+Timeout is the time delay with no data being entered, before a backup is done. Update is the secure port for data entry, change this to stop anyone nearby entering data. Result is the port for the leader board and results information. 80 is standard for web servers and should not need to be changed, unless you are just testing and already running a web server on the PC. Path is only needed if most of the files are in a different directory to the exe and cfg files. Such as when testing changes to the server software.
+
+`?Path=E:\Archery\Server\CPBserver\&Result=83&Update=4023&Timeout=30 `
+
+I'm using Windows 7 and Visual Studio Express 2013 to develop this.
+
+The server no longer runs on XP as this needs .Net 3.5 and only allows 10 connections. Windows 7 and 8 support up to 20 connections, to get more than 20 connections needs a server. Linux Mono needs .Net 4.0 or 4.5.
+
+The web browser needs HTML 5 to input data, so XP needs a recent version of Opera, or Firefox etc.
+
+The leader board I've also tried displaying on a Samsung Galaxy Ace.
+
+To run the server on Linux, you need to install "mono" runtime.
+Then open a terminal and cd to the directory with the program.
+Then type "sudo mono CPBserver.exe"
+It needs sudo to run as it opens a port number below 1000.
