@@ -14,16 +14,6 @@ The Best Archer and Junior championship checkboxes produce results tables which 
 
 The handicap and team checkboxes enable entry and results for handicap or team competitions.
 
-The World Archery Rules changes the tie breaks for metric rounds.
-
-Round | Tie Break 1 | Tie Break 2
-:-------:|:-------:|:-----------:
-AGB Imperial  | Hits | Golds
-AGB Metric    | Hits | X or 10
-AGB Worcester | Hits | 5
-WA Outdoor    | X or 10 | X
-WA Indoor     | X or 10 | 9
-
 There are 3 methods for the score entry system, either enter every arrow value, the dozen totals, or just totals.
 
 Click submit to store the information in the server. This will be written to the "data.csv" file after about 20 seconds.
