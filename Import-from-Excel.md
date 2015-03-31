@@ -20,7 +20,7 @@ CLUB: Column X, if this is unknown and left blank, it will be converted to a 0, 
      
     =IF(C2=0;"";C2)
     
-TEAM: This is not a team competition do leave it blank
+TEAM: This is not a team competition, so leave it blank.
 
 BOW: Only the first character of the data in column E is needed so cell Z2 is =LEFT(E2;1)
 
