@@ -10,9 +10,7 @@ Use the start input box to set the starting target for allocation. Add any arche
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/allocate1.jpg)
 
-
-
-Next add the compound and recurve archers spreading the compounds around.
+Clicking "Allocate All" for a round, will allocate Longbow archers to a number of targets and then fill any space with Bare Bow archers (or Recurve if there are not enough, or even Compound archers). It then allocates Compound archers spread over the next targets, followed by Recurve and any remaining Bare Bow archers. It tries to keep the highest scoring archers separate, and also spread the archers from the same club. The "Longbow Allocate" button only adds the Longbow archers and fills up those targets.
 
 If you need to add a 5th or 6th archer to a target, enter the target number in the box and click "Add E or F". If you find you don't need the extra place enter the target number in the box and click "Delete E or F".
 
