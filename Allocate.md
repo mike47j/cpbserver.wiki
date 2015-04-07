@@ -6,11 +6,11 @@ After adding all the archers they need to be sorted by round and bow type. Usual
 
 First click "Remove All", this removes all the archers from the targets and sorts the archers list by round and bow type.
 
-Find the Archers for the York round and with longbows and click each one, this will add them to the target list, then add bare bows and a couple of recurve. To leave 02D empty click the space.
-
-To remove an entry from the target list just click it.
+Use the start input box to set the starting target for allocation. Add any archers that have special needs, archers that want to be near each other or those that need extra space. Click each one, this will add them to the target list. To leave a space empty click the space. To remove an entry from the target list just click it.
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/allocate1.jpg)
+
+
 
 Next add the compound and recurve archers spreading the compounds around.
 
