@@ -7,7 +7,15 @@ Currently there are 3 methods of score entry. Unfortunately, score sheets often 
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/score1.jpg)
 
-Single key entry of arrow scores, the enter key sends data and gets the next score sheet. T or + for 10, X or `*` for inner ten, 0 or M for miss. So the number pad can be used to enter the scores. If you make a mistake the backspace key will delete the last arrow entered. For Imperial rounds the numbers 2, 4, 6, 8 and 10 are ignored. The Edit button allows small changes to be made to the Archers details.
+Single key entry of arrow scores:
+* the enter or space key sends the data and gets the next score sheet.
+* T or + for 10,
+* X or `*` for inner ten,
+* 0 or M for miss.
+* . Del or Backspace to delete the last arrow entered.
+* / is cancel, ignore any entry and exit back to the index page
+
+A number pad can be used to enter the scores. The buttons allow a tablet to be used to enter scores. For Imperial or Worcester rounds some numbers are ignored. The Edit button allows small changes to be made to the Archers details.
 
 The tie break columns depend on the round being shot.
 
