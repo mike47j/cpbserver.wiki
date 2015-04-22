@@ -1,6 +1,6 @@
 # Archery Tournament Software
 
-This software is a Windows based web server which uses JavaScript enabled web browsers to do the work. So multiple computers, laptops, tablets or smart phones can be used to share the load when entering data or to display the leader board and results.
+This software is a Windows or Linux based web server which uses JavaScript enabled web browsers to do the work. So multiple computers, laptops, tablets or smart phones can be used to share the load when entering data or to display the leader board and results.
 
 Handicaps and allowances are calculated from the round information using David Lane's algorithms. So by editing the round information file it's possible to have a handicap competition which includes rounds for which there is no published handicap table. e.g. Frostbite or Burntwood rounds.
 
