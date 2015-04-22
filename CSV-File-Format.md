@@ -4,7 +4,7 @@ The file can be read or written by Excel or OpenOffice.
 
 ```
 "Test",20,Medals Junior Team ,"","","","","","","","",
-TARGET,NAME,CLUB,TEAM,BOW,GENDER,ROUND,HANDICAP,TOTAL,TIEBREAK1,TIEBREAK2,STATE,ARROWCNT,ARROWS
+TARGET,NAME,CLUB,TEAM,BOW,GENDER,ROUND,HANDICAP,TOTAL,TIEBREAK1,TIEBREAK2,STATE,ARROWCNT,ARROWS,CLASS
 01A,Abigail,CPB,1,Recurve,F,Hereford / Bristol 1,43,133,23,2,Inuse,24,HHHHHFJHFFDDJHHFDAHHFFDD,
 01B,Addison,CPB,1,Recurve,JGU18,Hereford / Bristol 1,44,133,21,4,Inuse,24,JJHFFFJHHFAAJHFFFAHHFFFF,
 ```
@@ -50,4 +50,6 @@ Third line onwards, data according to the column headings
   * State - Inuse, Free, DNS, Retired
   * Number of Arrows shot
   * String of Arrows - A = Miss, B = 1, ... J = 9, K = 10, L = X
+  * Classification - GMB, MB, B, 1, 2, 3, JMB, JB, KCB (used by allocation)
+
 
