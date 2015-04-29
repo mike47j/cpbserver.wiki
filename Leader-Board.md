@@ -8,7 +8,14 @@ In our tournament Medals are given for shooting the round for your age (or longe
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/leader1.jpg)!
 
-The junior championship was needed because we have trophies. Junior championship points are calculated as scores are entered. The score is divided by the Bowmen classification score for each age group and round and multiplying by 2000. Rounds without a bowmen classification score are calculated using the handicap for the bowmen classification.
+The junior championship was needed because we have trophies. Junior championship points are calculated as scores are entered. The archers score is divided by the score for that round that someone with a Bowmen classification in the same age group would be expected to get and multiplying by 2000. The score for the round is calculated using David Lane's equations from the Bowman handicap level. eg. After 24 arrows Nathan has 152, the Gents Recurve U12 JBowmen score is 765 so 152 / 765 x 2000 = 397.386 points. The fraction is not shown but used to tie break. 
+
+Bow | Female | Girl U18 | Girl U16 | Girl U14 | Girl U12 | Male | Boy U18 | Boy U16 | Boy U14 | Boy U12
+:-------:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:
+Compound | 29 | 38 | 49 | 55 | 63 | 23 | 32 | 38 | 48 | 56
+Recurve  | 41 | 48 | 58 | 64 | 70 | 36 | 39 | 48 | 58 | 69
+Bare Bow | 57 | 59 | 65 | 72 | 78 | 49 | 57 | 60 | 67 | 75
+Longbow  | 65 | 64 | 70 | 77 | 83 | 60 | 62 | 65 | 72 | 81
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/leaderj.jpg)
 
