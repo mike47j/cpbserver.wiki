@@ -4,7 +4,8 @@ The file can be read or written by Excel or OpenOffice.
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/csv.jpg)
 
-First few lines of information with keyword and data separated by coma:
+First few lines of information with keyword and data separated by coma, each line is optional and the lines can be in any order.
+
   * Tournament Name
   * Number of Targets 1 to 90
   * Options, each separated by space
