@@ -9,6 +9,7 @@ The next few lines of information with keyword and data separated by coma, each 
 
 Keyword | data
 :------:|:----:
+VER: | 2 (must be the first line)
 HEADER: | Tournament Name
 TARGETS: | Number of Targets 1 to 90
 OPTIONS: | Options, each separated by space
@@ -20,7 +21,9 @@ PATRON: | The name of the Gentleman Patron
 TO: | The name and address of the Tournament Organiser
 TIME: | Time of assembly
 WEATHER: | Summary of the weather for the results list
+ARCHERS: | must be the last line of this section
 
+OPTIONS:
     * Medals - Gold, Silver or Bronze medals allocated by age, round
     * Junior - Junior Championship
     * Best - Best Archer
@@ -29,7 +32,6 @@ WEATHER: | Summary of the weather for the results list
     * WorldArchery
     * Dozen - score entry by dozen scores
     * Total - score entry by totals
-
 
 The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings. The headings can be in any order and columns with other headings are ignored.
 
