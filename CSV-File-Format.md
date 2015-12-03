@@ -1,9 +1,37 @@
 [Contents](Contents) [Next](AGB-Data-Export)
 
-The file can be read or written by Excel or OpenOffice.
+The file "data.csv" is read when the server starts, and is written a few seconds after a change is made. It can be read or written by Excel or OpenOffice.
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/csv.jpg)
 
+```
+VER:,2,
+HEADER:,"Test Competition 2015"
+VENUE:,"Test Location"
+TO:,"Tournament Organizer"
+DATE:,"01/09/2015"
+TIME:,"09:45am"
+JUDGES:,"TBA"
+PARAMOUNT:,"TBA"
+PATRON:,""
+WEATHER:,""
+TARGETS:,20
+OPTIONS:,Medals Junior Round 
+ARCHERS:,
+TARGET,FORENAME,SURNAME,CLUB,TEAM,BOW,GENDER,DATEOFBIRTH,ROUND,HANDICAP,TOTAL,TIEBREAK1,TIEBREAK2,STATE,ARROWCNT,ARROWS,CLASS,AGB,NOTES,
+01A,Liam,Patel,CPB,D,Longbow,M,,York,56.0,31,11,0,Inuse,24,AAAAAADDBAAAHFBAAAFDBBBA,,124611,,
+01B,Noah,Wilson,CPB,E,Longbow,M,,York,51.0,50,14,1,Inuse,24,FFDAAADDBAAAHFBBAAJDDBAA,,124624,,
+01C,Jacob,Young,CPB,C,Bare Bow,M,,York,38.0,133,21,4,Inuse,24,JJHFFFJHHFAAJHFFFAHHFFFF,,124603,,
+01D,Mason,Jones,CPB,D,Bare Bow,M,,York,45.0,88,22,1,Inuse,24,FDBBAAHFDDDBJHFDDBHHHFBB,,124618,,
+02A,Ethan,James,CPB,B,Compound,M,U18,York,50.0,31,11,0,Inuse,24,AAAAAADDBAAAHFBAAAFDBBBA,,124594,,
+02B,Benjamin,Walker,CPB,A,Recurve,M,,York,31.0,152,24,6,Inuse,24,JJHHFFJHFDDDJJJFFFHHHHFF,,124579,,
+02C,James,Morris,CPB,C,Recurve,M,,York,46.0,88,20,1,Inuse,24,HHFFDBHFDBBAJHFDBAFFFDAA,,124604,,
+02D,William,Thompson,CPB,E,Bare Bow,M,,York,40.0,118,24,0,Inuse,24,HHFFDDHHHDDBHHFFFBHFFFFD,,124632,,
+03A,Michael,Brown,CPB,E,Compound,M,,York,48.0,88,20,1,Inuse,24,HHFFDBHFDBBAJHFDBAFFFDAA,,124621,,
+03B,Daniel,Wright,CPB,B,Recurve,M,,York,37.0,133,21,4,Inuse,24,JJHFFFJHHFAAJHFFFAHHFFFF,,124586,,
+03C,Jayden,Hall,CPB,C,Recurve,M,,York,48.0,71,21,0,Inuse,24,FFDDBADDDBAAHFDDBBFFFDDD,,124605,,
+03D,,,,,,M,,York,100.0,0,0,0,Free,0,,,,,
+```
 The first line should be VER:,2,
 The next few lines of information with keyword and data separated by coma, each line is optional and the lines can be in any order.
 
@@ -24,12 +52,12 @@ WEATHER: | Summary of the weather for the results list
 ARCHERS: | must be the last line of this section
 
 OPTIONS:
+ * Round - Results by Round, Bow and Gender
  * Medals - Gold, Silver or Bronze medals allocated by age, round
  * Junior - Junior Championship
  * Best - Best Archer
- * Handicap
- * Team
- * WorldArchery
+ * Handicap - Handicap competition and results
+ * Team - Team competition and results
  * Dozen - score entry by dozen scores
  * Total - score entry by totals
 
