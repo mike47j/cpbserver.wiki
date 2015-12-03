@@ -4,11 +4,23 @@ The file can be read or written by Excel or OpenOffice.
 
 ![](https://github.com/mike47j/cpbserver/blob/master/images/csv.jpg)
 
-First few lines of information with keyword and data separated by coma, each line is optional and the lines can be in any order.
+The first line should be VER:,2,
+The next few lines of information with keyword and data separated by coma, each line is optional and the lines can be in any order.
 
-  * Tournament Name
-  * Number of Targets 1 to 90
-  * Options, each separated by space
+Keyword | data
+:------:|:----:
+HEADER: | Tournament Name
+TARGETS: | Number of Targets 1 to 90
+OPTIONS: | Options, each separated by space
+DATE: | Tournament date
+VENUE: | Tournament location
+JUDGES: | The names of all the judges
+PARAMOUNT: | The Lady Paramount or
+PATRON: | The name of the Gentleman Patron
+TOURNAMENTORGANISER: | The name and address of the Tournament Organiser
+TIME: | Time of assembly
+WEATHER: | Summary of the weather for the results list
+
     * Medals - Gold, Silver or Bronze medals allocated by age, round
     * Junior - Junior Championship
     * Best - Best Archer
@@ -17,14 +29,7 @@ First few lines of information with keyword and data separated by coma, each lin
     * WorldArchery
     * Dozen - score entry by dozen scores
     * Total - score entry by totals
-  * Tournament date
-  * Venue
-  * Judges
-  * Lady Paramount
-  * Gentleman Patron
-  * Tournament Organiser
-  * Time of assembly
-  * Weather
+
 
 The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings.
 
