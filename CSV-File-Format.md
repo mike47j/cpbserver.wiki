@@ -33,27 +33,27 @@ OPTIONS:
  * Dozen - score entry by dozen scores
  * Total - score entry by totals
 
-The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings. The headings can be in any order and columns with other headings are ignored.
+The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings. The columns are optional and can be in any order. Columns with other headings such as ADDRESS or EMAIL are ignored.
 
-Third line onwards, data according to the column headings
-  * TARGET: 2 digits + letter A-F
-  * NAME:
-  * Club
-  * Team code
-  * Bow type R = Recurve, C = Compound, L = Longbow, B = Bare Bow
-  * GENDER:
-    * M = Man, W or F = Woman,
-  * DATEOFBIRTH: in one of 2 formats
-    * U18 = Junior under 18, U14 = Junior under 14, ...
-    * 01/01/2001 for junior date of birth dd/mm/yyyy
-  * Round
-  * Handicap
-  * Running Total
-  * Tie Break 1 - Hits or X/10
-  * Tie Break 2 - Golds, 5s, X/10, X or 9s
-  * State - Inuse, Free, DNS, Retired
-  * Number of Arrows shot
-  * String of Arrows - A = Miss, B = 1, ... J = 9, K = 10, L = X
-  * Classification - GMB, MB, B, 1, 2, 3, JMB, JB, KCB (used by allocation)
-
+Keyword | data
+:------:|:----:
+TARGET | 2 digits + letter A-F
+FORENAME | Forename
+SURNAME | Family name
+NAME | First forename and Surname (separate columns are better)
+CLUB | club name
+TEAM | Team code for team competitions
+BOW | R = Recurve, C = Compound, L = Longbow, B = Bare Bow
+GENDER | M = Man, W or F = Woman,
+DATEOFBIRTH | in one of 2 formats, U18 = Junior under 18 or dd/mm/yyyy for junior date of birth
+ROUND | Round name
+HANDICAP | for handicap competitions
+TOTAL | Running Total
+TIEBREAK1 | First Tie Break - Hits or X/10
+TIEBREAK2 | Second Tie Break - Golds, 5s, X/10, X or 9s
+STATE | Inuse, Free, DNS, Retired, DQ
+ARROWCNT | Number of Arrows shot
+ARROWS | String of Arrow scores - A = Miss, B = 1, ... J = 9, K = 10, L = X
+CLASS | AGB Classification - GMB, MB, B, 1, 2, 3, JMB, JB, KCB (used by allocation)
+NOTES | Anything affecting target allocation eg Wheelchair
 
