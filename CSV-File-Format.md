@@ -1,4 +1,4 @@
-[Contents](Contents)
+[Contents](Contents) [Next](AGB-Data-Export)
 
 The file can be read or written by Excel or OpenOffice.
 
