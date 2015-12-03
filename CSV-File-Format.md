@@ -24,14 +24,14 @@ WEATHER: | Summary of the weather for the results list
 ARCHERS: | must be the last line of this section
 
 OPTIONS:
-    * Medals - Gold, Silver or Bronze medals allocated by age, round
-    * Junior - Junior Championship
-    * Best - Best Archer
-    * Handicap
-    * Team
-    * WorldArchery
-    * Dozen - score entry by dozen scores
-    * Total - score entry by totals
+ * Medals - Gold, Silver or Bronze medals allocated by age, round
+ * Junior - Junior Championship
+ * Best - Best Archer
+ * Handicap
+ * Team
+ * WorldArchery
+ * Dozen - score entry by dozen scores
+ * Total - score entry by totals
 
 The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings. The headings can be in any order and columns with other headings are ignored.
 
