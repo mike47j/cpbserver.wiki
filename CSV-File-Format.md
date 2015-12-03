@@ -17,7 +17,7 @@ VENUE: | Tournament location
 JUDGES: | The names of all the judges
 PARAMOUNT: | The Lady Paramount or
 PATRON: | The name of the Gentleman Patron
-TOURNAMENTORGANISER: | The name and address of the Tournament Organiser
+TO: | The name and address of the Tournament Organiser
 TIME: | Time of assembly
 WEATHER: | Summary of the weather for the results list
 
