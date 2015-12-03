@@ -13,3 +13,5 @@ Make any changes to an archers details except for the target number.
 Use move/swap to change an archer(s) target number.
 
 Take care when changing the round as it needs to match others on the target, unless you are going to re-allocate all the target numbers.
+
+For Juniors either the date of birth or U18, U16, U14 or U12 is accepted.
