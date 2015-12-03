@@ -2,14 +2,9 @@
 
 The file can be read or written by Excel or OpenOffice.
 
-```
-"Test",20,Medals Junior Team ,"","","","","","","","",
-TARGET,NAME,CLUB,TEAM,BOW,GENDER,ROUND,HANDICAP,TOTAL,TIEBREAK1,TIEBREAK2,STATE,ARROWCNT,ARROWS,CLASS
-01A,Abigail,CPB,1,Recurve,F,Hereford / Bristol 1,43,133,23,2,Inuse,24,HHHHHFJHFFDDJHHFDAHHFFDD,
-01B,Addison,CPB,1,Recurve,JGU18,Hereford / Bristol 1,44,133,21,4,Inuse,24,JJHFFFJHHFAAJHFFFAHHFFFF,
-```
+![](https://github.com/mike47j/cpbserver/blob/master/images/csv.jpg)
 
-First Line information separated by coma:
+First few lines of information with keyword and data separated by coma:
   * Tournament Name
   * Number of Targets 1 to 90
   * Options, each separated by space
@@ -30,7 +25,7 @@ First Line information separated by coma:
   * Time of assembly
   * Weather
 
-Second line column headings, not used yet
+The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings.
 
 Third line onwards, data according to the column headings
   * Target 2 digits + letter A-F
