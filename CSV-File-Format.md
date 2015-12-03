@@ -31,7 +31,7 @@ WEATHER: | Summary of the weather for the results list
     * Total - score entry by totals
 
 
-The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings.
+The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings. The headings can be in any order and columns with other headings are ignored.
 
 Third line onwards, data according to the column headings
   * TARGET: 2 digits + letter A-F
