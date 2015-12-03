@@ -28,15 +28,16 @@ First few lines of information with keyword and data separated by coma:
 The keyword ARCHERS: marks the start of the archer data which starts with a line of column headings.
 
 Third line onwards, data according to the column headings
-  * Target 2 digits + letter A-F
-  * Name
+  * TARGET: 2 digits + letter A-F
+  * NAME:
   * Club
   * Team code
   * Bow type R = Recurve, C = Compound, L = Longbow, B = Bare Bow
-  * Gender, 2 formats for juniors
-    * M = Senior Male, F = Senior Female,
-    * JBU18 = Junior Boy under 18, JGU14 = Junior Girl under 14, ...
-    * M01/01/01 or F01/01/01 for junior date of birth dd/mm/yy
+  * GENDER:
+    * M = Man, W or F = Woman,
+  * DATEOFBIRTH: in one of 2 formats
+    * U18 = Junior under 18, U14 = Junior under 14, ...
+    * 01/01/2001 for junior date of birth dd/mm/yyyy
   * Round
   * Handicap
   * Running Total
