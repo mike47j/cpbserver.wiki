@@ -13,7 +13,7 @@ Single key entry of arrow scores:
 * X or `*` for inner ten,
 * 0 or M for miss.
 * . Del or Backspace to delete the last arrow entered.
-* / is cancel, ignore any entry and exit back to the index page
+* / is cancel, save any changes and exit back to the index page
 
 A number pad can be used to enter the scores. The buttons allow a tablet to be used to enter scores. For Imperial or Worcester rounds some numbers are ignored. The Edit button allows small changes to be made to the Archers details.
 
